@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "538415030172",
+    "project_id": "cooking-help-26e6b",
+    "storage_bucket": "cooking-help-26e6b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538415030172:android:28c0871154698ec40f3259",
+        "android_client_info": {
+          "package_name": "com.cookinghelp.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAldllpK3mQmY4yIFRdKTJCRS4hX7vlZwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538415030172:android:0d4616907c3e86310f3259",
+        "android_client_info": {
+          "package_name": "com.example.cookinghelp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAldllpK3mQmY4yIFRdKTJCRS4hX7vlZwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
