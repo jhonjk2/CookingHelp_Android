@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF4E8">
+
+    <ImageView
+        android:id="@+id/imgCozinha"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/splash_inicial"
+        android:scaleType="fitCenter"
+        android:contentDescription="Elementos decorativos da cozinha"/>
+
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Primeira palavra: COOKING -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/letraC"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="C"
+                android:textColor="#F28C28"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/letraO1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="O"
+                android:textColor="#F28C28"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/letraO2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="O"
+                android:textColor="#F28C28"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/letraK"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="K"
+                android:textColor="#F28C28"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/letraI"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="I"
+                android:textColor="#F28C28"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/letraN"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="N"
+                android:textColor="#F28C28"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/letraG"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="G"
+                android:textColor="#F28C28"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- Segunda palavra: HELP -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/letraH"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="H"
+                android:textColor="#4A3425"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/letraE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="E"
+                android:textColor="#4A3425"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/letraL"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="L"
+                android:textColor="#4A3425"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/letraP"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="P"
+                android:textColor="#4A3425"
+                android:textSize="42sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- Identificação do aluno -->
+        <TextView
+            android:id="@+id/txtAluno"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="jhonatas40632"
+            android:textColor="#777777"
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+
+</FrameLayout>
