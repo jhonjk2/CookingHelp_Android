@@ -140,13 +140,12 @@
 
         </LinearLayout>
 
-        <!-- Identificação do aluno -->
         <TextView
             android:id="@+id/txtAluno"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="30dp"
-            android:text="jhonatas40632"
+            android:text="Jhonatas Moraes | Nº 40632"
             android:textColor="#777777"
             android:textSize="14sp"/>
 

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF4E8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Adicionar Receita"
+            android:textColor="#F28c28"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <!--Fotografia para receita-->
+        <ImageView
+            android:id="@+id/imgReceita"
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:background="#F5DFC9"
+            android:scaleType="centerCrop"
+            android:contentDescription="Fotografia da Receita"
+            android:src="@android:drawable/ic_menu_camera"/>
+
+        <Button
+            android:id="@+id/btnEscolherImagem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Escolher Foto"
+            android:backgroundTint="#F28C28"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!--nome da receita-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nome da Receita"
+            android:textColor="#4A3425"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/edtNomeReceita"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex.: Bolo de Chocolate"
+            android:inputType="textCapSentences"
+            android:layout_marginBottom="16dp"/>
+
+        <!--descrição da receita-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Descrição"
+            android:textColor="#4A3425"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/edtDescricaoReceita"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descreva a Receita. . ."
+            android:inputType="textCapSentences|textMultiLine"
+            android:minLines="3"
+            android:gravity="top"
+            android:layout_marginBottom="16dp"/>
+
+        <!--Tempo para preparação da receita-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tempo de Preparação da Receita (minutos)"
+            android:textColor="#4A3425"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/edtTempoPreparacao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex.: 45"
+            android:inputType="number"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ingredientes"
+            android:textColor="#4A3425"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/edtIngredientes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Um ingrediente Por Linha"
+            android:inputType="textCapSentences|textMultiLine"
+            android:minLines="4"
+            android:gravity="top"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modo de Prepoaração"
+            android:textColor="#4A3425"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/edtPassos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descreva os passos, um por linha..."
+            android:inputType="textCapSentences|textMultiLine"
+            android:minLines="5"
+            android:gravity="top"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnGuardarReceita"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Guardar Receita"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:backgroundTint="#F28C28"/>
+    </LinearLayout>
+
+</ScrollView>

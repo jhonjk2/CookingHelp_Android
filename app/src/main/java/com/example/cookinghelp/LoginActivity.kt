@@ -1,5 +1,6 @@
 package com.example.cookinghelp
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -68,6 +69,10 @@ class LoginActivity : AppCompatActivity() {
             .addOnCompleteListener(this) { tarefa ->
                 if (tarefa.isSuccessful) {
                     Toast.makeText(this, "Login realizado com sucesso!", Toast.LENGTH_SHORT).show()
+
+                    val intent = Intent(this, MainActivity::class.java)
+                    startActivity(intent)
+                    finish()
                 } else {
                     Toast.makeText(
                         this,
